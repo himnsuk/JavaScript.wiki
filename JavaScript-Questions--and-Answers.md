@@ -26,7 +26,8 @@ Object.isSealed(obj); // === true
 obj.foo = 'quux';
 
 // But you can't convert data properties to accessors, or vice versa.
-Object.defineProperty(obj, 'foo', { get: function() { return 'g'; } }); // throws a TypeError
+Object.defineProperty(obj, 'foo', { get: function() { return 'g'; } }); 
+// throws a TypeError
 
 // Now any changes, other than to property values, will fail.
 obj.quaxxor = 'the friendly duck'; // silently doesn't add the property
