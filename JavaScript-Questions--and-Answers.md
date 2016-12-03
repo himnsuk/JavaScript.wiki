@@ -36,12 +36,15 @@ delete obj.foo; // silently doesn't delete the property
 // ...and in strict mode such attempts will throw TypeErrors.
 function fail() {
   'use strict';
-  delete obj.foo; // throws a TypeError
+  delete obj.foo;
+  // throws a TypeError
   obj.sparky = 'arf'; // throws a TypeError
 }
 fail();
 
 // Attempted additions through Object.defineProperty will also throw.
-Object.defineProperty(obj, 'ohai', { value: 17 }); // throws a TypeError
-Object.defineProperty(obj, 'foo', { value: 'eit' }); // changes existing property value
+Object.defineProperty(obj, 'ohai', { value: 17 }); 
+// throws a TypeError
+Object.defineProperty(obj, 'foo', { value: 'eit' }); 
+// changes existing property value
 ```
