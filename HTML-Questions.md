@@ -8,7 +8,7 @@
 	* Web Workers
 	* SSE (Server Sent Events)
 
-1. #### Geolocation
+#### Geolocation
 ```javascript
 function getLocation() {
     if (navigator.geolocation) {
@@ -22,17 +22,19 @@ function showPosition(position) {
 }
 getLocation();
 ```
-3 #### Watching Current Position
+
+#### Watching Current Position in Geolocation
 ```javascript
 function getLocation() {
-if (navigator.geolocation) {
+    if (navigator.geolocation) {
 	navigator.geolocation.watchPosition(showPosition);
-} else {
+    } else {
 	 console.log("Geolocation is not supported by this browser.");
-}
+    }
 }
 function showPosition(position) {
 	console.log( position.coords.latitude, position.coords.longitude); 
 }
 getLocation();
 ```
+
