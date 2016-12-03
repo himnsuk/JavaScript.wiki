@@ -9,7 +9,7 @@
 	* SSE (Server Sent Events)
 
 1. #### Geolocation
-```
+```javascript
 function getLocation() {
     if (navigator.geolocation) {
         navigator.geolocation.getCurrentPosition(showPosition);
@@ -22,8 +22,8 @@ function showPosition(position) {
 }
 getLocation();
 ```
-	* #### Watching Current Position
-```
+3 #### Watching Current Position
+```javascript
 function getLocation() {
 if (navigator.geolocation) {
 	navigator.geolocation.watchPosition(showPosition);
