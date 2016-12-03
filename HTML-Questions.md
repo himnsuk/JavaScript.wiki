@@ -8,8 +8,8 @@
 	* Web Workers
 	* SSE (Server Sent Events)
 
-	1. #### Geolocation
-	```
+1. #### Geolocation
+```
 function getLocation() {
     if (navigator.geolocation) {
         navigator.geolocation.getCurrentPosition(showPosition);
