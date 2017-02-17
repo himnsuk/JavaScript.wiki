@@ -1,5 +1,25 @@
 ### JavaScript Interview Questions and answers
 
+#### Data Types
+1. String
+2. Numbers
+3. Boolean
+4. NULL
+5. undefined
+
+#### Closure
+* A Closure is an inner function which have access to outer function variables.
+
+```javascript
+var hello = function(){
+  var text = "hello, " + name;
+  return function() {
+    console.log(text);
+  }
+}
+```
+
+
 #### Object.seal()
 > By default, objects are extensible (new properties can be added to them). Sealing an object prevents new properties from being added and marks all existing properties as non-configurable. This has the effect of making the set of properties on the object fixed and immutable. Making all properties non-configurable also prevents them from being converted from data properties to accessor properties and vice versa, but it does not prevent the values of data properties from being changed. Attempting to delete or add properties to a sealed object, or to convert a data property to accessor or vice versa, will fail, either silently or by throwing a TypeError (most commonly, although not exclusively, when in strict mode code).
 
@@ -198,28 +218,28 @@ In a tabbed browser, such as Firefox, each tab contains its own window object (a
 ##### XMLHttpRequest.onreadystatechange
   * An EventHandler that is called whenever the readyState attribute changes.
 
-##### XMLHttpRequest.readyState 
+##### XMLHttpRequest.readyState
   * Returns an unsigned short, the state of the request.
 
-##### XMLHttpRequest.response 
+##### XMLHttpRequest.response
   * Returns an ArrayBuffer, Blob, Document, JavaScript object, or a DOMString, depending on the value of XMLHttpRequest.responseType. that contains the response entity body.
 
-##### XMLHttpRequest.responseText 
+##### XMLHttpRequest.responseText
   * Returns a DOMString that contains the response to the request as text, or null if the request was unsuccessful or has not yet been sent.
 
 ##### XMLHttpRequest.responseType
   * Is an enumerated value that defines the response type.
 
-##### XMLHttpRequest.responseURL 
+##### XMLHttpRequest.responseURL
   * Returns the serialized URL of the response or the empty string if the URL is null.
 
 ##### XMLHttpRequest.responseXML   Not available to workers
   * Returns a Document containing the response to the request, or null if the request was unsuccessful, has not yet been sent, or cannot be parsed as XML or HTML.
 
-##### XMLHttpRequest.status 
+##### XMLHttpRequest.status
   * Returns an unsigned short with the status of the response of the request.
 
-##### XMLHttpRequest.statusText 
+##### XMLHttpRequest.statusText
   * Returns a DOMString containing the response string returned by the HTTP server. Unlike XMLHTTPRequest.status, this includes the entire text of the response message ("200 OK", for example).
 
 ### Calculating Page Load Time In JavaScript
@@ -269,7 +289,7 @@ console.log(o.a); // 1
 
 console.log(o.b); // 2
 // Is there a 'b' own property on o? Yes, and its value is 2.
-// The prototype also has a 'b' property, but it's not visited. 
+// The prototype also has a 'b' property, but it's not visited.
 // This is called "property shadowing"
 
 console.log(o.c); // 4
@@ -306,12 +326,9 @@ var p = Object.create(o);
 p.a = 4; // creates an own property 'a' on p
 console.log(p.m()); // 5
 // when p.m is called, 'this' refers to p.
-// So when p inherits the function m of o, 
+// So when p inherits the function m of o,
 // 'this.a' means p.a, the own property 'a' of p
 
 ```
 
 ### Different ways to create objects and the resulting prototype chain
-
-
-

@@ -18,7 +18,7 @@ function getLocation() {
     }
 }
 function showPosition(position) {
-    console.log( position.coords.latitude, position.coords.longitude); 
+    console.log( position.coords.latitude, position.coords.longitude);
 }
 getLocation();
 ```
@@ -33,8 +33,22 @@ function getLocation() {
     }
 }
 function showPosition(position) {
-	console.log( position.coords.latitude, position.coords.longitude); 
+	console.log( position.coords.latitude, position.coords.longitude);
 }
 getLocation();
 ```
 
+#### New HTML5 Elements
+
+#### Sudo Classes
+| Selector | Example | Example Description |
+| -------- | :-----: | :-----------------: |
+| :active	|a:active	| Selects the active link|
+
+#### Sudo Elements
+
+1. ::after
+2. ::before
+3. ::first-letter
+4. ::first-line
+5. ::selection
