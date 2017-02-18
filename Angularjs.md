@@ -37,7 +37,59 @@ More Information:
 4. factory
 5. decorator
 6. provider
-=======
+
+#### Understanding the transclude option of directive definition?
+Consider a directive called myDirective in an element, and that element is enclosing some other content, let's say:
+```javascript
+  <div my-directive>
+      <button>some button</button>
+      <a href="#">and a link</a>
+  </div>
+```
+
+If myDirective is using a template, you'll see that the content of <div my-directive> will be replaced by your directive template. So having:
+
+```javascript
+  app.directive('myDirective', function(){
+      return{
+          template: '<div class="something"> This is my directive content</div>'
+      }
+  });
+```
+will result in this render:
+
+```javascript
+  <div class="something"> This is my directive content</div>
+```
+Notice that the content of your original element <div my-directive> will be lost (or better said, replaced). So, say good-bye to these buddies:
+```javascript
+  <button>some button</button>
+  <a href="#">and a link</a>
+```
+So, what if you want to keep your button and a href in the DOM? You'll need something called transclusion. The concept is pretty simple: Include the content from one place into another. So now your directive will look something like this:
+
+```javascript
+  app.directive('myDirective', function(){
+      return{
+          transclude: true,
+          template: '<div class="something" ng-transclude> This is my directive content</div>'
+      }
+  });
+```
+
+This would render:
+
+```javascript
+  <div class="something"> This is my directive content
+      <button>some button</button>
+      <a href="#">and a link</a>
+  </div>. 
+```
+
+In conclusion, you basically use transclude when you want to preserve the contents of an element when you're using a directive.
+
+My code example is here http://jsfiddle.net/7LRDS/1/ You could also benefit from watching: https://egghead.io/lessons/angularjs-transclusion-basics
+
 ##### Common ways to communicate between modules of your application using core AngularJS functionality include:
 
 * Using services
