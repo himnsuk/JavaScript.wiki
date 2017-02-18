@@ -7,7 +7,6 @@
 
 And finally here is a screencast that shows all three used together in a single view: https://egghead.io/lessons/angularjs-isolate-scope-review
 
-<<<<<<< HEAD
 
 #### AngularJS : Difference between angular-route and angular-ui-router
 
@@ -3375,4 +3374,3 @@ Use [Gulp](http://gulpjs.com) or [Grunt](http://gruntjs.com) for creating automa
 For anything else, API reference, check the [Angular documentation](//docs.angularjs.org/api).
 
 **[Back to top](#table-of-contents)**
->>>>>>> 35b62cb28b6eebea5b853e9fe8998aa0e06a80c1
