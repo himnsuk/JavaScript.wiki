@@ -20,6 +20,44 @@ var hello = function(){
 ```
 
 
+#### Constructors and object instances
+
+```javascript
+  function createNewPerson(name) {
+    var obj = {};
+    obj.name = name;
+    obj.greeting = function() {
+      alert('Hi! I\'m ' + this.name + '.');
+    };
+    return obj;
+  }
+```
+* You can now create a new person by calling this function — try the following lines in your browser's JavaScript console:
+
+```javascript
+  var salva = createNewPerson('Salva');
+  salva.name;
+  salva.greeting()
+```
+* Replace your previous function with the following
+
+```javascript
+  function Person(name) {
+    this.name = name;
+    this.greeting = function() {
+      alert('Hi! I\'m ' + this.name + '.');
+    };
+  }
+```
+
+* So how do we call a constructor to create some objects?
+
+  * Add the following lines below your previous code addition:
+
+```javascript
+  var person1 = new Person('Bob');
+  var person2 = new Person('Sarah');
+```
 #### Object.seal()
 > By default, objects are extensible (new properties can be added to them). Sealing an object prevents new properties from being added and marks all existing properties as non-configurable. This has the effect of making the set of properties on the object fixed and immutable. Making all properties non-configurable also prevents them from being converted from data properties to accessor properties and vice versa, but it does not prevent the values of data properties from being changed. Attempting to delete or add properties to a sealed object, or to convert a data property to accessor or vice versa, will fail, either silently or by throwing a TypeError (most commonly, although not exclusively, when in strict mode code).
 
