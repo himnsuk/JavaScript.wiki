@@ -1,3 +1,5 @@
+#### Angular JS Code Optimization
+[Tips and practices to optimize your AngularJS app](https://medium.com/developers-writing/tips-and-practices-to-optimize-your-angularjs-app-8118550ff808#.hv8g4nllu)
 #### What is the difference between & vs @ and = in angularJS
 @ allows a value defined on the directive attribute to be passed to the directive's isolate scope. The value could be a simple string value (myattr="hello") or it could be an AngularJS interpolated string with embedded expressions (myattr="my_{{helloText}}"). You can think of it as "one-way" communication from the parent scope into the child directive. John Lindquist has a series of short screencasts explaining each of these. Screencast on @ is here: https://egghead.io/lessons/angularjs-isolate-scope-attribute-binding
 
