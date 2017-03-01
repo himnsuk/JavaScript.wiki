@@ -30,7 +30,7 @@ person.bio()
 person.greeting() 
 // Hi I'm Bob.
 ```
-#### Typeof
+#### Typeof Results
 
 
 |Type |	Result |
