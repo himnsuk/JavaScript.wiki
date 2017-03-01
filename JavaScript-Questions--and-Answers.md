@@ -1,5 +1,50 @@
 ### JavaScript Interview Questions and answers
 
+#### Object Basics
+
+```javascript
+var person = {
+  name: ['Bob', 'Smith'],
+  age: 32,
+  gender: 'male',
+  interests: ['music', 'skiing'],
+  bio: function() {
+    alert(this.name[0] + ' ' + this.name[1] + ' is ' + this.age + ' years old. He likes ' + this.interests[0] + ' and ' + this.interests[1] + '.');
+  },
+  greeting: function() {
+    alert('Hi! I\'m ' + this.name[0] + '.');
+  }
+};
+```
+After saving and refreshing, try entering some of the following into your text input:
+
+```javascript
+person.name[0] 
+// Bob
+person.age 
+// 32
+person.interests[1] 
+// music
+person.bio() 
+// Bob Smith is 32 year old. Hel likes music and skiiing.
+person.greeting() 
+// Hi I'm Bob.
+```
+#### Typeof
+
+
+|Type |	Result |
+|:----|:-------|
+| Undefined |	"undefined" |
+| Null |	"object" (see below) |
+| Boolean	| "boolean" |
+| Number |	"number" |
+| String |	"string" |
+| Symbol | (new in ECMAScript 2015)	"symbol" |
+| Host object (provided by the JS environment) |	Implementation-dependent |
+| Function object (implements [[Call]] in ECMA-262 terms) |	"function" |
+| Any other object |	"object" |
+
 #### Data Types
 1. String
 2. Numbers
