@@ -15,3 +15,7 @@ In an extremely rough and simplified sketch, assuming the simplest possible HTTP
 11. browser renders response, or offers a download dialog for unrecognized types
 
 Again, discussion of each of these points have filled countless pages; take this only as a short summary. Also, there are many other things happening in parallel to this (processing typed-in address, speculative prefetching, adding page to browser history, displaying progress to user, notifying plugins and extensions, rendering the page while it's downloading, pipelining, connection tracking for keep-alive, checking for malicious content etc.) - and the whole operation gets an order of magnitude more complex with HTTPS (certificates and ciphers and pinning, oh my!).
+
+
+1. [What Exactly happen when you type  in URL  in browser](http://careers.hotjar.com/o/frontend-developer-europe/?source=Stackoverflow)
+2. [How Browser Works](https://www.html5rocks.com/en/tutorials/internals/howbrowserswork/)
