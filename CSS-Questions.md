@@ -18,9 +18,9 @@ Below is the best all-around solution I could build to vertically and horizontal
 }
 
 .inner {
-  margin-left: auto;
-  margin-right: auto;
+  margin:0 auto;
   width: 400px;
+  text-algin-center;
   /*whatever width you want*/
 }
 ```
@@ -34,3 +34,4 @@ Below is the best all-around solution I could build to vertically and horizontal
   </div>
 </div>
 ```
+<script async src="//jsfiddle.net/himnsuk/g4kL6u27/17/embed/js,html,css,result/dark/"></script>
