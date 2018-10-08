@@ -34,4 +34,4 @@ Below is the best all-around solution I could build to vertically and horizontal
   </div>
 </div>
 ```
-<script async src="//jsfiddle.net/himnsuk/g4kL6u27/17/embed/js,html,css,result/dark/"></script>
+[Fiddle Link](https://jsfiddle.net/himnsuk/0g5unp47/)
