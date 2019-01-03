@@ -9,9 +9,9 @@ var observable = new Rx.Observable.create(observer => {
   observer.next(2);
 });
 
-// observable.pipe(map(x=> x*2)).subscribe(response => {
-//   console.log(response);
-// });
+observable.pipe(map(x=> x*2)).subscribe(response => {
+  console.log(response);
+});
 
 
 var subject = new Rx.Subject();
